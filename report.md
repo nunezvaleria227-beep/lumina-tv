@@ -1,0 +1,133 @@
+# Prueba QA de Lumina TV
+
+- **INFO** Pantalla de inicio de sesión dibujada a 5431 ms de abrir la app
+- **INFO** Servidor de prueba: solo manda listas a la identificación okhttp (solo_ua=okhttp)
+- **OK** Entró a la app: el inicio se dibujó a 2350 ms de pulsar Entrar
+- **TRABON** 1459 ms en entrar :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 556 ms en entrar :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 343 ms en entrar :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **LENTO** Abrir movies: lista en pantalla a 10964 ms; peor trabón 252 ms (LISTO películas (130000 elementos, 1405 filas) a 10964 ms de abrir Movies)
+- **TRABON** 252 ms en abrir movies :: 11% MutableScatterSet.findFirstAvailableSlot:1 < MutableScatterSet.findAbsoluteInsertIndex:122 || 11% WrapperRenderNodeLayerHelperMethods.onDescendantInvalidated:1 < GraphicsLayerOwnerLayer.updateLayerProperties:671 || 11% LineBreaker.nComputeLineBreaks:-2 < LineBreaker.computeLineBreaks:478
+- **TRABON** 237 ms en abrir movies :: 80% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 10% BinderProxy.transactNative:-2 < BinderProxy.transact:540 || 10% AndroidCanvas.drawRoundRect:1 < LayoutNodeDrawScope.drawRoundRect-ZuiqVtQ:75
+- **TRABON** 221 ms en abrir movies :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **INFO** Lista LIVE: 22000 elementos y 452 categorías, lista en 8162 ms
+- **INFO** Lista SERIES: 28000 elementos y 602 categorías, lista en 10852 ms
+- **INFO** Lista MOVIES: 130000 elementos y 1402 categorías, lista en 19220 ms
+- **OK** Sin contenido con su identificación: RESCATE LIVE: llega contenido con okhttp/4.12.0 en 10.0.2.2:8880 (antes LuminaTV/1.0); las tres listas llegaron con contenido
+- **INFO** Servidor de prueba: listas para cualquier identificación otra vez (solo_ua=)
+- **INFO** Medición interna: lista live: categorías 21 ms, descarga 54 ms (0 KB), lectura e índices 0 ms, 0 elementos
+- **INFO** Medición interna: lista movies: categorías 61 ms, descarga 15 ms (0 KB), lectura e índices 0 ms, 0 elementos
+- **INFO** Medición interna: lista series: categorías 69 ms, descarga 52 ms (0 KB), lectura e índices 0 ms, 0 elementos
+- **INFO** Medición interna: lista live: categorías 103 ms, descarga 6449 ms (7600 KB), lectura e índices 1053 ms, 22440 elementos
+- **INFO** Medición interna: lista series: categorías 36 ms, descarga 7547 ms (16789 KB), lectura e índices 2697 ms, 28700 elementos
+- **INFO** Medición interna: lista movies: categorías 116 ms, descarga 16041 ms (46698 KB), lectura e índices 2502 ms, 133940 elementos
+- **OK** Abrir live: lista en pantalla a 256 ms; peor trabón 145 ms (LISTO TV en vivo (22000 canales, 454 filas) a 256 ms de abrir Live)
+- **TRABON** 145 ms en abrir live :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 119 ms en abrir live :: 25% Object.getClass:74 < ComposeUiNode$Companion$SetModifier$1.invoke:18 || 25% SlotWriter.startGroup:0 < ComposerImpl.startReplaceGroup:53 ... ComponentsKt$PosterCard$1.invoke:397 < ComponentsKt.FocusCard-dNgdfXs:712 < DetailScreensKt$EpisodeBrowser$lambda$47$lambda$46$lambda$45$$inlined$items$default$4.invoke:276 || 25% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 104 ms en abrir live :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **OK** live · cambiar categorías: 1 trabones, peor 106 ms, total 106 ms
+- **TRABON** 106 ms en live · cambiar categorías :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **OK** live · bajar por la lista: 8 trabones, peor 163 ms, total 950 ms
+- **TRABON** 163 ms en live · bajar por la lista :: 75% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 25% Intrinsics.areEqual:1 < MutableScatterMap.get:86 ... MainActivity.dispatchKeyEvent:59
+- **TRABON** 136 ms en live · bajar por la lista :: 66% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 33% SuspendLambda.<init>:1 < RealImageLoader$execute$3.<init>:5 ... ComponentsKt.ChannelLogo-6a0pyJM:353 < ComponentsKt$PosterCard$1.invoke:157 < ComponentsKt.FocusCard-dNgdfXs:712
+- **OK** Abrir movies: lista en pantalla a 175 ms; peor trabón 110 ms (LISTO películas (130000 elementos, 1405 filas) a 175 ms de abrir Movies)
+- **TRABON** 110 ms en abrir movies :: 33% AtomicLongFieldUpdater$CASUpdater.get:474 < BufferedChannel.<init>:33 ... ComponentsKt.FocusCard-dNgdfXs:378 < ComponentsKt.PosterCard:244 < PosterGridScreenKt$PosterGridScreen$3$1$2$4$1$invoke$lambda$5$lambda$4$$inlined$itemsIndexed$default$4.invoke:317 || 33% DerivedSnapshotState$ResultRecord.readableHash:165 < DerivedSnapshotState$ResultRecord.isValid:39 || 33% AnchoredGroupPath.currentThreadId:1 < SnapshotIdS
+- **TRABON** 107 ms en abrir movies :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **OK** movies · cambiar categorías: 2 trabones, peor 165 ms, total 309 ms
+- **TRABON** 165 ms en movies · cambiar categorías :: 50% MessageQueue.nativePollOnce:-2 < MessageQueue.next:335 || 50% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 144 ms en movies · cambiar categorías :: 33% ChildHandleNode.getOnCancelling:0 < JobSupport.notifyCancelling:37 || 33% TextUnit.equals-impl0:0 < ParagraphStyle.<init>:24 || 33% Canvas.translate:724 < AndroidCanvas.translate:3
+- **OK** movies · bajar por la lista: 11 trabones, peor 156 ms, total 1334 ms
+- **TRABON** 156 ms en movies · bajar por la lista :: 75% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 25% DpKt.access$addLayoutNodeChildren:17 < FocusTraversalKt.searchChildren-4C6V_qg:93 ... MainActivity.dispatchKeyEvent:59
+- **TRABON** 152 ms en movies · bajar por la lista :: 33% MutableObjectIntMap.<init>:0 < CompositionImpl.recordReadOf:36 ... ComponentsKt$PosterCard$1.invoke:936 < ComponentsKt.FocusCard-dNgdfXs:712 < ComponentsKt$$ExternalSyntheticLambda14.invoke:41 || 33% BinderProxy.transactNative:-2 < BinderProxy.transact:540 || 33% OuterPlacementScope.<init>:1 < LookaheadCapablePlaceable.<init>:7 ... MainActivity.dispatchKeyEvent:59
+- **OK** Abrir series: lista en pantalla a 248 ms; peor trabón 141 ms (LISTO series (28000 elementos, 605 filas) a 248 ms de abrir SeriesList)
+- **TRABON** 141 ms en abrir series :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 123 ms en abrir series :: 25% Paint.nInit:-2 < Paint.<init>:558 || 25% DrawResult.<init>:0 < CompositionImpl.<init>:110 || 25% Paint.getNativeInstance:681 < BaseRecordingCanvas.drawBitmap:89
+- **TRABON** 122 ms en abrir series :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **OK** series · cambiar categorías: 8 trabones, peor 318 ms, total 1430 ms
+- **TRABON** 318 ms en series · cambiar categorías :: 55% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 11% AtomicIntegerFieldUpdater$AtomicIntegerFieldUpdaterImpl.get:499 < CancellableContinuationImpl.dispatchResume:3 || 11% DefinedRequestOptions.<init>:1 < ImageRequest$Builder.build:225
+- **TRABON** 234 ms en series · cambiar categorías :: 75% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 25% MessageQueue.nativePollOnce:-2 < MessageQueue.next:335
+- **OK** series · bajar por la lista: 6 trabones, peor 151 ms, total 744 ms
+- **TRABON** 151 ms en series · bajar por la lista :: 75% FocusTraversalKt.clearFocus:1 < FocusTraversalKt.requestFocusForChild:374 ... MainActivity.dispatchKeyEvent:59 || 25% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 136 ms en series · bajar por la lista :: 25% LookaheadCapablePlaceable$layout$1.getHeight:1 < NodeCoordinator.setMeasureResult$ui_release:35 || 25% MeasureScope.layout$1:1 < AsyncImageKt$Content$2.measure-3p2s80s:17 || 25% ContextWrapper.getPackageManager:102 < ScrollableKt$CanDragCalculation$1.invoke:19
+- **OK** Abrir live: lista en pantalla a 129 ms; peor trabón 0 ms (LISTO TV en vivo (49 canales, 454 filas) a 129 ms de abrir Live)
+- **OK** live · cambiar categorías: 4 trabones, peor 159 ms, total 504 ms
+- **TRABON** 159 ms en live · cambiar categorías :: 40% HardwareRenderer.nSetStopped:-2 < HardwareRenderer.setStopped:475 || 20% SpanStyle.<init>:0 < TextStyleKt.resolveDefaults:264 || 20% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 130 ms en live · cambiar categorías :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **OK** live · bajar por la lista: 0 trabones, peor 0 ms, total 0 ms
+- **OK** Abrir movies: lista en pantalla a 230 ms; peor trabón 170 ms (LISTO películas (96 elementos, 1405 filas) a 230 ms de abrir Movies)
+- **TRABON** 170 ms en abrir movies :: 66% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 33% MessageQueue.nativePollOnce:-2 < MessageQueue.next:335
+- **TRABON** 151 ms en abrir movies :: 25% Trace.endSection:299 < ComposerImpl.doCompose:266 || 25% Recomposer$effectJob$1$1.invoke:1 < GraphicsLayerV29.record:35 || 25% ChannelSegment.casState$kotlinx_coroutines_core:1 < BufferedChannel.updateCellReceive:31 ... ComponentsKt.PosterImage:542 < ComponentsKt$PosterCard$1.invoke:717 < ComponentsKt.FocusCard-dNgdfXs:712
+- **OK** movies · cambiar categorías: 3 trabones, peor 177 ms, total 445 ms
+- **TRABON** 177 ms en movies · cambiar categorías :: 33% HardwareRenderer.nSetStopped:-2 < HardwareRenderer.setStopped:475 || 16% Canvas.restore:677 < AndroidCanvas.restore:3 || 16% Density.roundToPx-0680j_4:1 < SizeNode.getTargetConstraints-OenEA2s:36
+- **TRABON** 142 ms en movies · cambiar categorías :: 75% HardwareRenderer.nSetStopped:-2 < HardwareRenderer.setStopped:475 || 25% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **OK** movies · bajar por la lista: 0 trabones, peor 0 ms, total 0 ms
+- **OK** Abrir series: lista en pantalla a 258 ms; peor trabón 152 ms (LISTO series (46 elementos, 605 filas) a 258 ms de abrir SeriesList)
+- **TRABON** 152 ms en abrir series :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 135 ms en abrir series :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 120 ms en abrir series :: 33% Task.<init>:1 < DispatchedTask.<init>:4 ... ComponentsKt.PosterImage:542 < ComponentsKt$PosterCard$1.invoke:717 < ComponentsKt.FocusCard-dNgdfXs:712 || 33% -Bitmaps.lazy:0 < Pending.<init>:67 || 33% SizeKt.toPath:419 < PathComponent.draw:9
+- **OK** series · cambiar categorías: 3 trabones, peor 172 ms, total 452 ms
+- **TRABON** 172 ms en series · cambiar categorías :: 50% HardwareRenderer.nSetStopped:-2 < HardwareRenderer.setStopped:475 || 16% NativeAllocationRegistry.registerNativeAllocation:293 < NativeAllocationRegistry.registerNativeAllocation:247 || 16% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 165 ms en series · cambiar categorías :: 100% HardwareRenderer.nSetStopped:-2 < HardwareRenderer.setStopped:475
+- **OK** series · bajar por la lista: 1 trabones, peor 122 ms, total 122 ms
+- **TRABON** 122 ms en series · bajar por la lista :: 100% HardwareRenderer.nPause:-2 < HardwareRenderer.pause:456
+- **OK** Abrir live: lista en pantalla a 215 ms; peor trabón 154 ms (LISTO TV en vivo (49 canales, 241 filas) a 215 ms de abrir Live)
+- **TRABON** 154 ms en abrir live :: 25% Intrinsics.areEqual:1 < GraphicsLayerOwnerLayer.updateLayerProperties:495 || 25% Integer.valueOf:865 < ComposableLambdaImpl.invoke:28 ... ComponentsKt.FocusCard-dNgdfXs:712 < DetailScreensKt$EpisodeBrowser$lambda$47$lambda$46$lambda$45$$inlined$items$default$4.invoke:276 || 25% Lambda.getArity:1 < TypeIntrinsics.isFunctionOfArity:13 ... ComponentsKt$PosterCard$1.invoke:347 < ComponentsKt.FocusCard-dNgdfXs:712 < D
+- **OK** Abrir movies: lista en pantalla a 143 ms; peor trabón 0 ms (LISTO películas (96 elementos, 1068 filas) a 143 ms de abrir Movies)
+- **OK** Abrir series: lista en pantalla a 141 ms; peor trabón 0 ms (LISTO series (46 elementos, 477 filas) a 141 ms de abrir SeriesList)
+- **OK** Abrir movies: lista en pantalla a 175 ms; peor trabón 115 ms (LISTO películas (96 elementos, 1068 filas) a 175 ms de abrir Movies)
+- **TRABON** 115 ms en abrir movies :: 33% DpCornerSize.<init>:1 < RoundedCornerShapeKt.RoundedCornerShape-0680j_4:3 ... ComponentsKt.PosterCard:188 < PosterGridScreenKt$PosterGridScreen$3$1$2$4$1$invoke$lambda$5$lambda$4$$inlined$itemsIndexed$default$4.invoke:317 || 33% WrapperRenderNodeLayerHelperMethods.onDescendantInvalidated:1 < GraphicsLayerOwnerLayer.move--gyyYBs:42 || 33% CanvasDrawScope.getDrawContext:1 < DrawScope.getSize-NH-jbRc:1
+- **FALLO** Ficha de película no abrió
+- **TRABON** 136 ms en ficha de película :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **AVISO** Al pulsar OK en la ficha: dActivity: ActivityRecord{7f94fbb u0 com.luminatv.tv/.MainActivity t9}
+- **AVISO** Después de «ficha de película y reproducir» la app no estaba en pantalla (cord{1a60668 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}); se vuelve a abrir
+- **OK** Abrir series: lista en pantalla a 217 ms; peor trabón 125 ms (LISTO series (28000 elementos, 605 filas) a 217 ms de abrir SeriesList)
+- **TRABON** 125 ms en abrir series :: 33% NodeChain.has-H91voCI$ui_release:1 < NodeCoordinator.getParentData:7 || 33% GraphicsLayerV29.setPosition-H0pRuoY:1 < GraphicsLayerOwnerLayer.updateDisplayList:105 || 33% InlineList.threadContextElements:1 < DispatchedContinuation.<init>:17 ... ComponentsKt.PosterImage:542 < ComponentsKt$PosterCard$1.invoke:717 < ComponentsKt.FocusCard-dNgdfXs:712
+- **OK** Ficha de serie abrió en 163 ms
+- **TRABON** 252 ms en ficha de serie :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 222 ms en ficha de serie :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **OK** Abrir live: lista en pantalla a 143 ms; peor trabón 0 ms (LISTO TV en vivo (22000 canales, 454 filas) a 143 ms de abrir Live)
+- **INFO** Al pulsar OK dos veces en un canal: tivity: ActivityRecord{fbc159a u0 com.luminatv.tv/.PlayerActivity t10}
+- **AVISO** Después de «canal en vivo» la app no estaba en pantalla (cord{1a60668 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}); se vuelve a abrir
+- **OK** Buscar «fuego»: peor trabón 0 ms; en pantalla: Atrás | Lumina TV | Buscar | fuego | Todo | En vivo | Películas | Series
+- **AVISO** Después de «buscar» la app no estaba en pantalla (cord{1a60668 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}); se vuelve a abrir
+- **OK** Con la sesión guardada, el inicio se dibujó a 3714 ms de abrir la app
+- **TRABON** 1401 ms en abrir la app :: 83% HardwareRenderer.nSetStopped:-2 < HardwareRenderer.setStopped:475 || 6% BitmapFactory.nativeDecodeAsset:-2 < BitmapFactory.decodeStream:762 ... MainActivity$onCreate$1.invoke:333 < ThemeKt.MiTvTheme:141 < MainActivity$onCreate$1.invoke:394 || 3% BinderProxy.transactNative:-2 < BinderProxy.transact:540
+- **TRABON** 1244 ms en abrir la app :: 95% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 1% VMRuntime.newUnpaddedArray:-2 < ArrayUtils.newUnpaddedObjectArray:77 || 1% Thread.nativeCreate:-2 < Thread.start:887 ... PlayerActivity$$ExternalSyntheticLambda1.run:739 < MainActivity$$ExternalSyntheticLambda0.doFrame:10
+- **OK** Abrir movies: lista en pantalla a 471 ms; peor trabón 397 ms (LISTO películas (130000 elementos, 1405 filas) a 471 ms de abrir Movies)
+- **TRABON** 397 ms en abrir movies :: 6% MutableSnapshot.getWriteObserver$runtime_release:1 < SnapshotKt.notifyWrite:10 ... ComponentsKt.PosterImage:542 < ComponentsKt$PosterCard$1.invoke:717 < ComponentsKt.FocusCard-dNgdfXs:712 || 6% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 6% Object.hashCode:115 < MutableObjectIntMap.findIndex:525 ... BrowseState.getBlockedIds:3 < BrowseState$$ExternalSyntheticLambda0.invoke:614 
+- **TRABON** 143 ms en abrir movies :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 127 ms en abrir movies :: 75% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 25% ScatterMapKt.loadedCapacity:1 < MutableScatterSet.initializeStorage:53
+- **OK** Abrir live: lista en pantalla a 274 ms; peor trabón 163 ms (LISTO TV en vivo (22000 canales, 454 filas) a 274 ms de abrir Live)
+- **TRABON** 163 ms en abrir live :: 20% AtomicLongFieldUpdater$CASUpdater.addAndGet:505 < BufferedChannel.incCompletedExpandBufferAttempts$default:8 ... ComponentsKt.ChannelLogo-6a0pyJM:353 < ComponentsKt$PosterCard$1.invoke:157 < ComponentsKt.FocusCard-dNgdfXs:712 || 20% Arrays.fill:2793 < ArraysKt.fill$default:4 || 20% NodeChain.<init>:0 < LayoutNode.<init>:22
+- **TRABON** 120 ms en abrir live :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 116 ms en abrir live :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **INFO** Memoria: Java 71 MB, total 260 MB
+- **INFO** Cuadros lentos según Android: 45 (100.00%) — en el emulador sin GPU real esto es normal
+- **OK** Demo vencida (Expired) al abrir: aviso sí; campos vacíos; intentos con la cuenta vencida: 1; en pantalla: Lumina TV | Tus series y películas en un mismo lugar | Inicia sesión | Escribe el usuario y la contraseña que te dio tu proveedor. | Usuario | Contraseña | OCULTAR | Tu demostración o tu suscripción ya terminó.
+Escribe el usuario y la contraseña nuevos que te 
+- **OK** Al volver a abrir la app ya no prueba la demo vencida (intentos: 0)
+- **OK** Cuenta vencida (403) al abrir: aviso sí; campos vacíos; intentos con la cuenta vencida: 1; en pantalla: Lumina TV | Tus series y películas en un mismo lugar | Inicia sesión | Escribe el usuario y la contraseña que te dio tu proveedor. | Usuario | Contraseña | OCULTAR | El servidor no aceptó este usuario.
+Si era una demostración, ya terminó: escribe el usuario y 
+- **OK** Con el usuario nuevo entra a la primera
+- **OK** Abrir live: lista en pantalla a 368 ms; peor trabón 300 ms (LISTO TV en vivo (22000 canales, 454 filas) a 368 ms de abrir Live)
+- **TRABON** 300 ms en abrir live :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 186 ms en abrir live :: 100% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 185 ms en abrir live :: 16% SlotWriter.dataIndexToDataAddress:1 < SlotWriter.rawUpdate:19 ... DetailScreensKt$EpisodeBrowser$lambda$47$lambda$46$lambda$45$$inlined$items$default$4.invoke:276 || 16% ResultKt.coerceIn:0 < Placeable.onMeasuredSizeChanged:19 || 16% SlotWriter.dataIndexToDataAnchor:1 < SlotWriter.startGroup:18 ... ComponentsKt$PosterCard$1.invoke:356 < ComponentsKt.FocusCard-dNgdfXs:712 < DetailScreensKt$EpisodeBrowser$lambda$47
+- **INFO** Vencida viendo: en pantalla: El servidor no aceptó este usuario.
+Si era una demostración, ya terminó: escribe el usuario y la contraseña nuevos que te enviaron (mayúsculas y minúsculas cuentan).
+
+Pulsa OK o Atrás para escribir el usuario nuevo.; pedidos de video después de vencerse: 4
+- **OK** Vencida viendo: OK lleva a la entrada con el aviso
+- **OK** Vencida viendo: no se queda reintentando (4 pedidos al servidor)
+- **OK** Sin contenido: RESCATE LIVE: sin contenido después de 6 intentos; aviso en el inicio: sí; en pantalla: Lumina TV | Buscar | Inicio | En vivo | Películas | Series | Guía | Más
+- **OK** Reintentar después de que vuelve el contenido: {'LIVE': 22000, 'SERIES': 28000, 'MOVIES': 130000}
+- **INFO** Trabones del hilo principal en toda la prueba: 256 (de ellos 80 por código de la app), total 65343 ms
+- **TRABON** 1149 ms en la prueba :: 55% AssetManager.isUpToDate:1337 < ActivityThread.isLoadedApkResourceDirsUpToDate:2398 || 29% BinderProxy.transactNative:-2 < BinderProxy.transact:540 || 5% ImageDecoder.nDecodeBitmap:-2 < ImageDecoder.decodeBitmapInternal:1712 ... MainActivity.onCreate:37
+- **TRABON** 397 ms en la prueba :: 6% MutableSnapshot.getWriteObserver$runtime_release:1 < SnapshotKt.notifyWrite:10 ... ComponentsKt.PosterImage:542 < ComponentsKt$PosterCard$1.invoke:717 < ComponentsKt.FocusCard-dNgdfXs:712 || 6% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434 || 6% Object.hashCode:115 < MutableObjectIntMap.findIndex:525 ... BrowseState.getBlockedIds:3 < BrowseState$$ExternalSyntheticLambda0.invoke:614 
+- **TRABON** 349 ms en la prueba :: 100% Object.wait:-2 < Object.wait:442
+- **TRABON** 316 ms en la prueba :: 25% ImageDecoder.nDecodeBitmap:-2 < ImageDecoder.decodeBitmapInternal:1712 ... MainActivity.onCreate:37 || 12% AnchoredGroupPath.<clinit>:44 < AnchoredGroupPath.mutableStateOf:1 ... ParentalControl.<init>:5 < AppViewModel.<init>:24 < MainActivity.qaOpen:3 || 12% InsetsState.readFromParcel:651 < IWindowManager$Stub$Proxy.getWindowInsets:5468 ... MainActivity.onCreate:37
+- **TRABON** 306 ms en la prueba :: 78% MessageQueue.nativePollOnce:-2 < MessageQueue.next:335 || 21% HardwareRenderer.nSyncAndDrawFrame:-2 < HardwareRenderer.syncAndDrawFrame:434
+- **TRABON** 298 ms en la prueba :: 36% BinderProxy.transactNative:-2 < BinderProxy.transact:540 ... MainActivity.onCreate:37 || 27% ImageDecoder.nDecodeBitmap:-2 < ImageDecoder.decodeBitmapInternal:1712 ... MainActivity.onCreate:37 || 9% LifecycleDispatcher$DispatcherActivityCallback.onActivityCreated:8 < Application.dispatchActivityCreated:373 ... MainActivity.onCreate:1
+- **TRABON** 280 ms en la prueba :: 55% Object.wait:-2 < Object.wait:442 ... PlayerActivity.onStop:63 || 33% Object.wait:-2 < Object.wait:442 || 11% BinderProxy.transactNative:-2 < BinderProxy.transact:540
+- **TRABON** 252 ms en la prueba :: 11% MutableScatterSet.findFirstAvailableSlot:1 < MutableScatterSet.findAbsoluteInsertIndex:122 || 11% WrapperRenderNodeLayerHelperMethods.onDescendantInvalidated:1 < GraphicsLayerOwnerLayer.updateLayerProperties:671 || 11% LineBreaker.nComputeLineBreaks:-2 < LineBreaker.computeLineBreaks:478
+- **RESUMEN** 1 fallos, 0 cierres, 0 ANR
