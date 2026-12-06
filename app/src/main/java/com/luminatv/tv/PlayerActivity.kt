@@ -248,7 +248,13 @@ class PlayerActivity : ComponentActivity() {
             .setReadTimeoutMs(20_000)
 
         val exo = ExoPlayer.Builder(this, AudioSupport.renderersFactory(this))
-            .setLoadControl(com.luminatv.tv.FastStart.loadControl())
+            .setLoadControl(
+                if (items.getOrNull(index)?.isLive == false) {
+                    com.luminatv.tv.FastStart.vodLoadControl()
+                } else {
+                    com.luminatv.tv.FastStart.loadControl()
+                }
+            )
             .setMediaSourceFactory(DefaultMediaSourceFactory(DefaultDataSource.Factory(this, dataSourceFactory)))
             .build()
         exo.addListener(listener)
